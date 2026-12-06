@@ -26,13 +26,13 @@
 ## GitHub e upload (ekbar)
 
 1. github.com e notun repository (jemon `amaz-manpower`) — Public ba Private (Private hole Pages er jonno GitHub Pro lagte pare)
-2. **Add file ▸ Upload files** — ei folder er **shob file** (`index.html`, `sw.js`, `manifest.webmanifest`, `version.json`, icon gulo, `.nojekyll`) ek shathe drag kore din → **Commit**
+2. **Add file ▸ Upload files** — ei folder er **shob file** (`index.html`, `sw.js`, `manifest.webmanifest`, `version.json`, icon gulo, `.nojekyll`) ar **`lib` folder** (PDF banano r file) ek shathe drag kore din → **Commit**
 3. **Settings ▸ Pages ▸ Source: Deploy from a branch ▸ Branch: main / (root) ▸ Save**
 4. 1–2 minute por link chalu: `https://<username>.github.io/amaz-manpower/`
 
 ## Update dewar niyom
 
-- Notun version ashle shudhu `index.html`, `version.json` ar `sw.js` bodle **Commit** korun.
+- Notun version ashle `index.html`, `version.json`, `sw.js` bodle **Commit** korun. `lib` folder na thakle sheta-o upload korun (ekbar-i lage).
 - `version.json` shob shomoy sathe upload korben — eta dekhei khola app "🆕 Notun version eshechhe → Ekhoni Update" dekhay.
 - Data kokhono muche na — data browser e (ar Cloud e), file e na.
 
@@ -47,7 +47,7 @@ Onno PC te prothom page er **"☁️ Cloud theke data anun"** — shob data ar u
 ## Shahajjo / Changelog
 
 Software er bhitore **F1** — puro User Guide ar protita version er poriborton.
-**Bortoman version: v4.10.3**
+**Bortoman version: v4.11.0**
 
 ## Tech
 
