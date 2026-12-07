@@ -1,7 +1,7 @@
-/* AMAZ Manpower — offline service worker (v4.11.0)
+/* AMAZ Manpower — offline service worker (v4.12.0)
    Ekbar internet shoho khullei app ta cache e thake; erpor internet chharao khole. */
 const APP_PREFIX = 'amaz-manpower-';
-const CACHE = APP_PREFIX + 'v4.11.0';
+const CACHE = APP_PREFIX + 'v4.12.0';
 const LIBS = APP_PREFIX + 'libs-v1';            // CDN library — version bodlaleo mucha hoy na
 const SHELL = ['./index.html', './manifest.webmanifest', './app-icon-192.png', './app-icon-512.png', './app-icon-maskable.png', './app-apple-touch.png', './lib/html2canvas.min.js', './lib/jspdf.umd.min.js'];
 const CDN = /(^|\.)(cdnjs\.cloudflare\.com|cdn\.jsdelivr\.net|unpkg\.com|fonts\.googleapis\.com|fonts\.gstatic\.com)$/;
